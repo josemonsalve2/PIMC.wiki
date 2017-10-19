@@ -4,7 +4,7 @@ Esta página contiene la información de como acceder a la base de datos desde n
 ## Listado Elementos Relacionales Principales
 1. Actividades
 2. Archivos
-  3. Documentos
+1. Documentos
 4. Embarcaciones
 5. EmbarcacionesRutas
 6. Eventos
