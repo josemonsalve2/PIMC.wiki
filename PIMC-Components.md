@@ -1,3 +1,5 @@
+
+
 # pimcListado
 
 Listados de palabras. Tiene tres possibles formatos, recibe un string con palabras separadas por comas.
@@ -14,7 +16,22 @@ Listados de palabras. Tiene tres possibles formatos, recibe un string con palabr
 
 Ejemplo:
 
-```
+```html
+
 <pimc-listado nombre="palabrasClaves" listado="palabrasClavesArray" csv-string="datosPrincipales.contenido.palabrasClaves" reportar-cambio="cambioDatoPrincipal()" tipo>
 
+```
+
+# pimcComentariosAnotaciones
+
+lista de comentarios o anotaciones. Los elementos relacionales tienen una base de datos de comentarios o anotaciones. Todos estos manejan la misma estructura. Este componente permite create un bloque de comentarios y anotaciones. Utilice el servicio pimcComentarios para poder cargarNotas o guardarNotas. 
+
+| binding | descripcion |
+| notas | lista de notas. Las notas son devueltas por el servicio pimcComentarios | 
+| reportarCambio | callback para cuando hay un cambio de alguna anotacion |
+
+ejemplo:
+
+```html
+<pimc-comentarios-anotaciones notas="notas.notas" reportar-cambio="notificarNotasCambios()"></pimc-comentarios-anotaciones>
 ```
