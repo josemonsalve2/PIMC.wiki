@@ -27,6 +27,7 @@ Ejemplo:
 lista de comentarios o anotaciones. Los elementos relacionales tienen una base de datos de comentarios o anotaciones. Todos estos manejan la misma estructura. Este componente permite create un bloque de comentarios y anotaciones. Utilice el servicio pimcComentarios para poder cargarNotas o guardarNotas. 
 
 | binding | descripcion |
+| ------- | ----------- |
 | notas | lista de notas. Las notas son devueltas por el servicio pimcComentarios | 
 | reportarCambio | callback para cuando hay un cambio de alguna anotacion |
 
