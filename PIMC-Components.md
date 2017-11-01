@@ -18,7 +18,12 @@ Ejemplo:
 
 ```html
 
-<pimc-listado nombre="palabrasClaves" listado="palabrasClavesArray" csv-string="datosPrincipales.contenido.palabrasClaves" reportar-cambio="cambioDatoPrincipal()" tipo>
+<pimc-listado 
+  nombre="palabrasClaves" 
+  listado="palabrasClavesArray" 
+  csv-string="datosPrincipales.contenido.palabrasClaves" 
+  reportar-cambio="cambioDatoPrincipal()">
+</pimc-listado>
 
 ```
 
@@ -34,5 +39,8 @@ lista de comentarios o anotaciones. Los elementos relacionales tienen una base d
 ejemplo:
 
 ```html
-<pimc-comentarios-anotaciones notas="notas.notas" reportar-cambio="notificarNotasCambios()"></pimc-comentarios-anotaciones>
+<pimc-comentarios-anotaciones 
+  notas="notas.notas" 
+  reportar-cambio="notificarNotasCambios()">
+</pimc-comentarios-anotaciones>
 ```
